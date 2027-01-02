@@ -1,0 +1,140 @@
+OmniFly Proprietary Source-Available License, Version 1.1
+
+Copyright (c) 2026 The OmniFly Author. All rights reserved.
+
+Please read this license before using OmniFly. By installing or using OmniFly
+you accept it. If you do not accept it, do not install or use OmniFly.
+
+1. DEFINITIONS
+"Rights Holder": the author of OmniFly, who publishes it through the official
+OmniFly GitHub repository.
+"OmniFly": the original source code, compiled files, installation packages,
+icons, logos, images and documentation published by the Rights Holder as
+OmniFly, in every version published under this license.
+"You": the person or organization using OmniFly.
+"Your Content": models, images, photographs, panoramas, camera routes,
+settings and other material you create with OmniFly.
+"Distribute": to give, publish, upload, mirror, sell, lend or otherwise make
+available to anyone else.
+
+2. SCOPE AND THIRD-PARTY COMPONENTS
+This license does not cover third-party components. They remain under their
+own licenses (see THIRD_PARTY_LICENSES.md). Nothing in this license limits any
+right you have under those licenses. Where there is a conflict, they prevail
+for the material they cover.
+
+Some components are licensed under the GNU Lesser General Public License
+(LGPL). For them, you may modify OmniFly for your own use, rebuild its helper
+programs with a modified version of such a library, and reverse engineer
+OmniFly as far as needed to debug those modifications.
+
+3. LICENSE GRANT
+Subject to your compliance with this license, the Rights Holder grants you a
+free, worldwide, non-exclusive, non-transferable license to:
+ (a) download OmniFly from the Rights Holder's official repository or
+     releases, and install and run it on computers you own or control, for
+     private, educational or commercial work;
+ (b) let your employees and contractors run it for your work, subject to this
+     license;
+ (c) keep backup copies;
+ (d) read the source code for learning and security review;
+ (e) modify it privately for your own use, without Distributing the result.
+
+4. RESTRICTIONS
+Without the Rights Holder's prior written permission you may not:
+ (a) Distribute OmniFly or a modified version of it, including through
+     extension stores, download sites, torrents or file-sharing services;
+ (b) sell, rent, lease, sublicense or charge for OmniFly, or include it in
+     another product, bundle or paid service;
+ (c) create and Distribute derivative works, translations or ports, or reuse
+     parts of the code, icons or images in another project;
+ (d) offer OmniFly's functions to third parties as a hosted or remote service;
+ (e) remove, hide or change copyright, license or attribution notices;
+ (f) claim OmniFly, or any part of it, as your own work;
+ (g) decompile or reverse engineer compiled parts of OmniFly, except where the
+     law expressly allows it or a license in section 2 grants that right;
+ (h) use the source code or assets to train, fine-tune or evaluate machine
+     learning models;
+ (i) use OmniFly to break the law or to infringe the rights of others.
+
+5. YOUR CONTENT
+The Rights Holder claims no rights in Your Content. You may use, sell and
+publish it freely. You are responsible for it, including the rights in any
+models, textures or other material that appear in it.
+
+6. OWNERSHIP AND RESERVED RIGHTS
+OmniFly is licensed, not sold. It is protected by copyright law, including
+Turkish Law No. 5846 on Intellectual and Artistic Works, and international
+treaties. All rights not expressly granted here are reserved, including the
+rights of adaptation, reproduction, distribution, performance and
+communication to the public.
+
+7. NAME AND LOGO
+This license grants no right to use the name "OmniFly" or its logos, except to
+refer truthfully to the original project. You may not use them for another
+product or in a way that suggests endorsement.
+
+8. GITHUB
+If the repository is public, GitHub's Terms of Service allow other users to
+view and fork it within GitHub. This license grants no further rights through
+such a fork.
+
+9. CONTRIBUTIONS AND FEEDBACK
+If you submit code, assets or other material to the project, you confirm that
+you have the right to do so, and you grant the Rights Holder a perpetual,
+worldwide, royalty-free, irrevocable and transferable license to use, modify,
+distribute, sublicense and relicense it, as far as the law allows.
+The Rights Holder may use ideas and feedback without any obligation to you.
+
+10. LOCAL DATA AND PRIVACY
+OmniFly does not include telemetry and does not send your models or personal
+data to the Rights Holder. Its gamepad helper communicates with the extension
+on your own computer (127.0.0.1). OmniFly stores settings, captures and log
+files on your computer. Log files may contain device names and file paths;
+check them before you share them.
+
+11. YOUR RESPONSIBILITIES
+Save and back up your models before using OmniFly, especially before large
+captures. You need your own valid SketchUp license and must follow its terms.
+
+12. SUPPORT, UPDATES AND LATER VERSIONS
+The Rights Holder has no duty to provide support, fixes or updates, and may
+change or end the project. Later versions may be published under different
+terms. This does not change the terms of a version you already received.
+
+13. TERMINATION
+This license ends automatically if you breach it. You must then stop using
+OmniFly and delete your copies of the material covered by this license.
+Sections 5, 6, 7, 9, 14, 15 and 16 survive. Rights under the licenses in
+section 2 end only as those licenses provide.
+
+14. NO WARRANTY
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, OMNIFLY IS PROVIDED "AS IS" AND "AS
+AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT,
+COMPATIBILITY WITH ANY SKETCHUP VERSION OR HARDWARE, OR ERROR-FREE OPERATION.
+
+15. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE RIGHTS HOLDER IS NOT LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES, INCLUDING LOSS OF
+DATA, MODELS, WORK TIME OR PROFITS, SOFTWARE CRASHES OR HARDWARE PROBLEMS,
+ARISING FROM THE USE OF OR INABILITY TO USE OMNIFLY. Nothing in this license
+excludes liability or consumer rights that cannot be excluded by law.
+
+16. GENERAL
+ (a) Turkish law governs this license. Disputes go to the competent courts of
+     the Republic of Turkiye. Mandatory consumer protections that apply to
+     you are not affected.
+ (b) If a provision is unenforceable, the others remain in effect.
+ (c) Not enforcing a right does not waive it.
+ (d) This license and the documents in section 2 are the whole license
+     agreement for OmniFly.
+ (e) LICENSE.tr.md is a Turkish translation. If the two differ, this English
+     text prevails.
+
+17. PERMISSIONS
+To ask for permission beyond this license, open an issue in the official
+OmniFly repository.
+
+SketchUp is a trademark of Trimble Inc. OmniFly is an independent project and
+is not affiliated with or endorsed by Trimble.
